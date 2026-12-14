@@ -46,3 +46,10 @@ dist-ssr
 /resultados/
 /anotaciones/
 /exportaciones/
+
+# Runtime WASM generado localmente
+/public/ort/
+*.ONNX
+*.PT
+*.onnx.data
+*_inferencia_v1.json
