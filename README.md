@@ -1,5 +1,14 @@
-# Vue 3 + Vite
+# IA-VARROA Web
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Aplicación de revisión experta de detecciones de varroas, sin servidor de inferencia.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Desarrollo
+Node.js 24 LTS. Ejecutar `npm ci`, `npm run dev` y `npm run build`.
+
+## Alcance actual
+Visor inicial de fotografías locales. La inferencia YOLO se realizará en Colab; la importación de detecciones y la edición se incorporarán en fases posteriores. No se envían las fotografías a un servidor.
+
+## Publicación
+En Settings > Pages, elegir GitHub Actions. El workflow compila y publica dist en cada push a main; también puede ejecutarse manualmente.
+
+No subir fotografías, datos de apicultura, modelos, anotaciones ni credenciales al repositorio público.
