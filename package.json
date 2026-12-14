@@ -4,12 +4,16 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/preparar-ort.mjs",
     "dev": "vite",
+    "prebuild": "node scripts/preparar-ort.mjs",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js"
   },
   "dependencies": {
-    "vue": "^3.5.47"
+    "vue": "^3.5.47",
+    "onnxruntime-web": "1.23.2"
   },
   "devDependencies": {
     "@vitejs/devtools": "^0.9.2",
