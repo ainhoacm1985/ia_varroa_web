@@ -22,3 +22,27 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Datos del proyecto: nunca publicar
+.env
+.env.*
+!.env.example
+*.pt
+*.onnx
+*.zip
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.webp
+*.tif
+*.tiff
+/fotografias/
+/dataset/
+/datasets/
+/modelos/
+/datos/
+/testing/
+/resultados/
+/anotaciones/
+/exportaciones/
